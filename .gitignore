@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Models
+models/*.pkl
+!models/.gitkeep
+
+# MLflow
+mlruns/
+
+# Reports
+reports/figures/*
+!reports/figures/.gitkeep
+reports/*.log
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
